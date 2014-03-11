@@ -2,18 +2,22 @@ Assorted coroutine, fibers and green thread libraries and resources
 
 ## Libraries
 
-* [libcoro](http://software.schmorp.de/pkg/libcoro.html) -- very low level, just does the coroutine switching
-* [libconcurrent](https://github.com/sharow/libconcurrent) & [libconcurrent homepage](http://code.google.com/p/libconcurrent/)
-* [Portable Coroutine Library (PCL)](http://xmailserver.org/libpcl.html)
-* [libtask](https://code.google.com/p/libtask/)
-* [libconcurrency](http://code.google.com/p/libconcurrency/)
-* [Protothreads](http://dunkels.com/adam/pt/)
-* [State Threads](http://state-threads.sourceforge.net/index.html)
-* [GNU Pth](http://www.gnu.org/software/pth/)
-* [libcoroutine](http://dekorte.com/projects/opensource/libcoroutine/index.html)
-* [RIBS](https://github.com/Adaptv/ribs2) -- Robust Infrastructure for Backend Systems
-* [libfiber](http://www.rkeene.org/projects/info/wiki/22)
-* [libevfibers](http://olkhovskiy.me/libevfibers/) -- based on libcoro and libev
+* Low Level
+** [libcoro](http://software.schmorp.de/pkg/libcoro.html) -- very low level, just does the coroutine switching
+* Coroutines
+** [libconcurrent](https://github.com/sharow/libconcurrent) & [libconcurrent homepage](http://code.google.com/p/libconcurrent/)
+* Fibers/Green-Threads
+** [libtask](https://code.google.com/p/libtask/)
+** [State Threads](http://state-threads.sourceforge.net/index.html)
+** [GNU Pth](http://www.gnu.org/software/pth/)
+** [RIBS](https://github.com/Adaptv/ribs2) -- Robust Infrastructure for Backend Systems
+* Unsorted
+** [Portable Coroutine Library (PCL)](http://xmailserver.org/libpcl.html)
+** [libconcurrency](http://code.google.com/p/libconcurrency/)
+** [Protothreads](http://dunkels.com/adam/pt/)
+** [libcoroutine](http://dekorte.com/projects/opensource/libcoroutine/index.html)
+** [libfiber](http://www.rkeene.org/projects/info/wiki/22)
+** [libevfibers](http://olkhovskiy.me/libevfibers/) -- based on libcoro and libev
 
 ## Resources
 
