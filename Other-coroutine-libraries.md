@@ -1,4 +1,4 @@
-Assorted coroutine libraries and resources
+Assorted coroutine, fibers and green thread libraries and resources
 
 ## Libraries
 
@@ -6,8 +6,15 @@ Assorted coroutine libraries and resources
 * [Portable Coroutine Library (PCL)](http://xmailserver.org/libpcl.html)
 * [libtask](https://code.google.com/p/libtask/)
 * [libconcurrency](http://code.google.com/p/libconcurrency/)
+* [Protothreads](http://dunkels.com/adam/pt/)
+* [State Threads](http://state-threads.sourceforge.net/index.html)
+* [GNU Pth](http://www.gnu.org/software/pth/)
+* [libcoroutine](http://dekorte.com/projects/opensource/libcoroutine/index.html)
 
 ## Resources
 
 * [Coroutine (Wikipedia)](http://en.wikipedia.org/wiki/Coroutine)
+* [Fiber (Wikipedia)](http://en.wikipedia.org/wiki/Fiber_%28computer_science%29)
+* [Green Threads (Wikipedia)](http://en.wikipedia.org/wiki/Green_threads)
 * ["minimal user-level thread package"](http://www.cs.uiowa.edu/~jones/opsys/threads/)
+* [Coroutines in C](http://www.chiark.greenend.org.uk/~sgtatham/coroutines.html) by Simon Tatham 
