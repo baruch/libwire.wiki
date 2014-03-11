@@ -2,7 +2,8 @@ Assorted coroutine, fibers and green thread libraries and resources
 
 ## Libraries
 
-* [libconcurrent](https://github.com/sharow/libconcurrent) [libconcurrent homepage](http://code.google.com/p/libconcurrent/)
+* [libcoro](http://software.schmorp.de/pkg/libcoro.html) -- very low level, just does the coroutine switching
+* [libconcurrent](https://github.com/sharow/libconcurrent) & [libconcurrent homepage](http://code.google.com/p/libconcurrent/)
 * [Portable Coroutine Library (PCL)](http://xmailserver.org/libpcl.html)
 * [libtask](https://code.google.com/p/libtask/)
 * [libconcurrency](http://code.google.com/p/libconcurrency/)
@@ -12,7 +13,6 @@ Assorted coroutine, fibers and green thread libraries and resources
 * [libcoroutine](http://dekorte.com/projects/opensource/libcoroutine/index.html)
 * [RIBS](https://github.com/Adaptv/ribs2) -- Robust Infrastructure for Backend Systems
 * [libfiber](http://www.rkeene.org/projects/info/wiki/22)
-* [libcoro](http://software.schmorp.de/pkg/libcoro.html)
 * [libevfibers](http://olkhovskiy.me/libevfibers/) -- based on libcoro and libev
 
 ## Resources
