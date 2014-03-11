@@ -10,6 +10,8 @@ Assorted coroutine, fibers and green thread libraries and resources
 * [State Threads](http://state-threads.sourceforge.net/index.html)
 * [GNU Pth](http://www.gnu.org/software/pth/)
 * [libcoroutine](http://dekorte.com/projects/opensource/libcoroutine/index.html)
+* [RIBS](https://github.com/Adaptv/ribs2) -- Robust Infrastructure for Backend Systems
+* [libfiber](http://www.rkeene.org/projects/info/wiki/22)
 
 ## Resources
 
@@ -17,4 +19,5 @@ Assorted coroutine, fibers and green thread libraries and resources
 * [Fiber (Wikipedia)](http://en.wikipedia.org/wiki/Fiber_%28computer_science%29)
 * [Green Threads (Wikipedia)](http://en.wikipedia.org/wiki/Green_threads)
 * ["minimal user-level thread package"](http://www.cs.uiowa.edu/~jones/opsys/threads/)
-* [Coroutines in C](http://www.chiark.greenend.org.uk/~sgtatham/coroutines.html) by Simon Tatham 
+* [Coroutines in C](http://www.chiark.greenend.org.uk/~sgtatham/coroutines.html) by Simon Tatham
+* [Coroutines in C Redux](http://higherlogics.blogspot.co.il/2008/07/coroutines-in-c-redux.html)
