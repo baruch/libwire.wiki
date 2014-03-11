@@ -12,6 +12,7 @@ Assorted coroutine, fibers and green thread libraries and resources
 * [libcoroutine](http://dekorte.com/projects/opensource/libcoroutine/index.html)
 * [RIBS](https://github.com/Adaptv/ribs2) -- Robust Infrastructure for Backend Systems
 * [libfiber](http://www.rkeene.org/projects/info/wiki/22)
+* [libcoro](http://software.schmorp.de/pkg/libcoro.html)
 
 ## Resources
 
