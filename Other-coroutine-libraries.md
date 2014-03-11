@@ -6,16 +6,16 @@ Assorted coroutine, fibers and green thread libraries and resources
  * [libcoro](http://software.schmorp.de/pkg/libcoro.html) -- very low level, just does the coroutine switching
 * Coroutines
  * [libconcurrent](https://github.com/sharow/libconcurrent) & [libconcurrent homepage](http://code.google.com/p/libconcurrent/)
+ * [Portable Coroutine Library (PCL)](http://xmailserver.org/libpcl.html)
+ * [libconcurrency](http://code.google.com/p/libconcurrency/)
+ * [libcoroutine](http://dekorte.com/projects/opensource/libcoroutine/index.html)
 * Fibers/Green-Threads
  * [libtask](https://code.google.com/p/libtask/)
  * [State Threads](http://state-threads.sourceforge.net/index.html)
  * [GNU Pth](http://www.gnu.org/software/pth/)
  * [RIBS](https://github.com/Adaptv/ribs2) -- Robust Infrastructure for Backend Systems
-* Unsorted
- * [Portable Coroutine Library (PCL)](http://xmailserver.org/libpcl.html)
- * [libconcurrency](http://code.google.com/p/libconcurrency/)
+ * [threads.c](http://homepage.cs.uiowa.edu/~jones/opsys/threads) (at the bottom of the page)
  * [Protothreads](http://dunkels.com/adam/pt/)
- * [libcoroutine](http://dekorte.com/projects/opensource/libcoroutine/index.html)
  * [libfiber](http://www.rkeene.org/projects/info/wiki/22)
  * [libevfibers](http://olkhovskiy.me/libevfibers/) -- based on libcoro and libev
 
@@ -27,3 +27,4 @@ Assorted coroutine, fibers and green thread libraries and resources
 * ["minimal user-level thread package"](http://www.cs.uiowa.edu/~jones/opsys/threads/)
 * [Coroutines in C](http://www.chiark.greenend.org.uk/~sgtatham/coroutines.html) by Simon Tatham
 * [Coroutines in C Redux](http://higherlogics.blogspot.co.il/2008/07/coroutines-in-c-redux.html)
+* [A Minimal User-Level Thread Package](http://homepage.cs.uiowa.edu/~jones/opsys/threads/) by Douglas W. Jones
