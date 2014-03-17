@@ -29,3 +29,4 @@ Assorted coroutine, fibers and green thread libraries and resources
 * [Coroutines in C](http://www.chiark.greenend.org.uk/~sgtatham/coroutines.html) by Simon Tatham
 * [Coroutines in C Redux](http://higherlogics.blogspot.co.il/2008/07/coroutines-in-c-redux.html)
 * [A Minimal User-Level Thread Package](http://homepage.cs.uiowa.edu/~jones/opsys/threads/) by Douglas W. Jones
+* [Cooperative Task Management](http://research.microsoft.com/%7Eadya/pubs/usenix2002-fibers.pdf) --  A 2002 USENIX paper from Microsoft that describes the software engineering advantages and disadvantages of different concurrency models in great detail.
