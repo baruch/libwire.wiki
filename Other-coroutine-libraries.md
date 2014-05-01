@@ -22,6 +22,7 @@ Assorted coroutine, fibers and green thread libraries and resources
 
 ## Resources
 
+* [Revisiting Coroutines](http://dl.acm.org/authorize?155562) by Ana Lucia de Moura and Roberto Ierusalimschy -- an expansive discussion of different coroutines and their classification and uses
 * [Coroutine (Wikipedia)](http://en.wikipedia.org/wiki/Coroutine)
 * [Fiber (Wikipedia)](http://en.wikipedia.org/wiki/Fiber_%28computer_science%29)
 * [Green Threads (Wikipedia)](http://en.wikipedia.org/wiki/Green_threads)
