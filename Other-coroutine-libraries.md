@@ -11,6 +11,7 @@ Assorted coroutine, fibers and green thread libraries and resources
  * [Portable Coroutine Library (PCL)](http://xmailserver.org/libpcl.html)
  * [libconcurrency](http://code.google.com/p/libconcurrency/)
  * [libcoroutine](http://dekorte.com/projects/opensource/libcoroutine/index.html)
+ * [libco](http://byuu.org/programming/libco/)
 * Fibers/Green-Threads
  * [libtask](https://code.google.com/p/libtask/)
  * [State Threads](http://state-threads.sourceforge.net/index.html)
