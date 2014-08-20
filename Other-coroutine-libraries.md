@@ -20,6 +20,7 @@ Assorted coroutine, fibers and green thread libraries and resources
  * [libevfibers](http://olkhovskiy.me/libevfibers/) -- based on libcoro and libev
  * [lthread](https://github.com/halayli/lthread)
  * [fiber-framework](https://code.google.com/p/fiber-framework/)
+ * [rinoo](https://github.com/reginaldl/librinoo)
 
 ## Resources
 
