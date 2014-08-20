@@ -25,6 +25,7 @@ Assorted coroutine, fibers and green thread libraries and resources
  * [fiber-framework](https://code.google.com/p/fiber-framework/)
  * [rinoo](https://github.com/reginaldl/librinoo)
  * [cgreenlet](https://github.com/geertj/cgreenlet)
+ * [millc](https://github.com/sustrik/mill) -- Preprocessor that adds GoLang-like syntactic sugar to writing of user-space-threads
 
 ## Resources
 
