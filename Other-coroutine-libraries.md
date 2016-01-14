@@ -30,6 +30,8 @@ Assorted coroutine, fibers and green thread libraries and resources
 
 ## Unsorted
  * https://github.com/mikewei/micoro
+ * https://github.com/Zewo/libvenice
+ * https://github.com/geofft/vireo
 
 ## Resources
 
