@@ -27,6 +27,7 @@ Assorted coroutine, fibers and green thread libraries and resources
  * [rinoo](https://github.com/reginaldl/librinoo)
  * [cgreenlet](https://github.com/geertj/cgreenlet)
  * [millc](https://github.com/sustrik/mill) -- Preprocessor that adds GoLang-like syntactic sugar to writing of user-space-threads
+ * [Continuation Passing C](https://github.com/kerneis/cpc) - language based on C with tree transformation approach.
 
 ## Unsorted
  * https://github.com/mikewei/micoro
