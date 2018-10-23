@@ -29,6 +29,7 @@ Assorted coroutine, fibers and green thread libraries and resources
  * [cgreenlet](https://github.com/geertj/cgreenlet)
  * [millc](https://github.com/sustrik/mill) -- Preprocessor that adds GoLang-like syntactic sugar to writing of user-space-threads
  * [Continuation Passing C](https://github.com/kerneis/cpc) - language based on C with tree transformation approach.
+ * [qthreads](https://github.com/Qthreads/qthreads) - lightweight locality-aware user-level threading runtime with multiple green-thread schedulers, including an M:N one with work stealing
 
 ## Unsorted
  * https://github.com/mikewei/micoro
