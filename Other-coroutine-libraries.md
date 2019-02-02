@@ -12,7 +12,7 @@ Assorted coroutine, fibers and green thread libraries and resources
   * [Portable Coroutine Library (PCL)](http://xmailserver.org/libpcl.html)
   * [libconcurrency](http://code.google.com/p/libconcurrency/)
   * [libcoroutine](http://dekorte.com/projects/opensource/libcoroutine/index.html)
-  * [libco](http://byuu.org/programming/libco/)
+  * [libco](https://byuu.org/library/libco/)
   * [libaco](https://github.com/hnes/libaco) -- A blazing fast and lightweight C asymmetric coroutine library (also with a detailed math proof).
 * Fibers/Green-Threads
   * [libtask](https://code.google.com/p/libtask/)
